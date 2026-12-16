@@ -73,8 +73,6 @@ const freakk = {
 
 <img src="https://streak-stats.demolab.com?user=arghyadeepmallick7&theme=tokyonight&hide_border=true" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=arghyadeepmallick7&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
-
 </div>
 
 ---
